@@ -1,4 +1,6 @@
-#MENU
+#注意  
+いずれのAPIもログインが必須です  
+#メニュー
 * [新規ルームの作成](#1)
 
 #POST
@@ -9,9 +11,12 @@ POST rooms
 * required  
     * (none)
 * option  
-    * name  
+    * creater_id=integer  
+      製作者のid  
+      省略した場合はcurrent_userのidになります  
+    * name=文字列  
       ルームの名前  
-      省略した場合は"room\##{id}"になります
+      省略した場合は"room\##{id}"になります  
 ### URL例
 POST https://lightning-thunder.herokuapp.com/api/v1/room
 ### 例の返り値
