@@ -17,15 +17,15 @@ POST users
 ### URL例
 POST https://lightning-thunder.herokuapp.com/api/v1/users?user[display_name]=小柳の国
 ### 例の返り値
-{
-"id": 1,
-"display_name": "小柳の国",
-"room_id": null,
-"win_count": 0,
-"lose_count": 0,
-"remember_token": "8d9833381ae4db02e1d86a09e459d81429fb2607",
-"created_at": "2015-04-12T08:43:50.658Z",
-"updated_at": "2015-04-12T08:43:50.667Z"
+{  
+"id": 1,  
+"display_name": "小柳の国",  
+"room_id": null,  
+"win_count": 0,  
+"lose_count": 0,  
+"remember_token": "8d9833381ae4db02e1d86a09e459d81429fb2607",  
+"created_at": "2015-04-12T08:43:50.658Z",  
+"updated_at": "2015-04-12T08:43:50.667Z"  
 }
 ### コメント
 この初めてAPIを呼ぶとremember_tokenがcookieに保存されます
