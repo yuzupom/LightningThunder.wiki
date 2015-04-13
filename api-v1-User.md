@@ -1,12 +1,8 @@
-https://lightning-thunder.herokuapp.com/api/v1/~~~
+#MENU
+* [新規ユーザーの作成/ユーザーの名前の変更](#1)
 
-* [to header5](#header5)
-* [to](#1)
-
-### header5
-### create new user
-##<a id="#1">新規ユーザーの作成/ユーザーの名前の変更</a>
-##<a id="1">新規ユーザーの作成/ユーザーの名前の変更</a>
+#POST
+##<a name="1"> 新規ユーザーの作成/ユーザーの名前の変更
 ### 例
 POST /users?user[display_name]=小柳の国
 ### return
