@@ -7,12 +7,11 @@
 POST users
 
 * required  
-(none)
-* option  
     * user[display_name]
       ユーザーの表示名前  
       「国」まで書いて送ってください  
-      これが空ならデフォルトのものになります  
+      文字列が「国」で終わっていない場合、デフォルトで用意されたものになります
+* option  
 
 ### URL例
 POST https://lightning-thunder.herokuapp.com/api/v1/users?user[display_name]=小柳の国
