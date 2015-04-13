@@ -9,12 +9,14 @@
 POST rooms
 
 * required  
-    * (none)
+    * room[number_of_players]=integer
+      部屋の収容人数
+      今回は４人戦のみなので、４を指定してください
 * option  
-    * creater_id=integer  
+    * room[creater_id]=integer  
       製作者のid  
       省略した場合はcurrent_userのidになります  
-    * name=文字列  
+    * room[name]=文字列  
       ルームの名前  
       省略した場合は"room\##{id}"になります  
 ### URL例
