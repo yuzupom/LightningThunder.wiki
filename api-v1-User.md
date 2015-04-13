@@ -1,9 +1,15 @@
 https://lightning-thunder.herokuapp.com/api/v1/~~~
-***
-# 新規ユーザーの作成/ユーザーの名前の変更
-## 例
+
+* [to header5](#header5)
+* [to](#1)
+
+### header5
+### create new user
+##<a id="#1">新規ユーザーの作成/ユーザーの名前の変更</a>
+##<a id="1">新規ユーザーの作成/ユーザーの名前の変更</a>
+### 例
 POST /users?user[display_name]=小柳の国
-## return
+### return
 {
 "id": 1,
 "display_name": "小柳の国",
@@ -14,7 +20,7 @@ POST /users?user[display_name]=小柳の国
 "created_at": "2015-04-12T08:43:50.658Z",
 "updated_at": "2015-04-12T08:43:50.667Z"
 }
-## コメント
+### コメント
 この初めてAPIを呼ぶとremember_tokenがcookieに保存されます
 ２回目以降は単にdisplay_nameが更新されるだけです
 このAPIを呼ぶことでセッションが確立し、cookieが破棄されるまで、ログインが継続します
