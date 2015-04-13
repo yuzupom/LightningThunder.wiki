@@ -9,9 +9,9 @@
 POST rooms
 
 * required  
-    * room[number_of_players]=integer
-      部屋の収容人数
-      今回は４人戦のみなので、４を指定してください
+    * room[number_of_players]=integer  
+      部屋の収容人数  
+      今回は４人戦のみなので、４を指定してください  
 * option  
     * room[creater_id]=integer  
       製作者のid  
