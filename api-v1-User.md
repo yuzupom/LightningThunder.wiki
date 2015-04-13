@@ -2,16 +2,18 @@
 * [新規ユーザーの作成/ユーザーの名前の変更](#1)
 
 #POST
-##<a name="1"> 新規ユーザーの作成/ユーザーの名前の変更
+##<a name="1"> 新規ユーザーの作成/ユーザーの名前の変更  
 ### 表記
 POST users
-*required
-**(none)
-*option
-**user[display_name]
-***ユーザーの表示名前
-***「国」まで書いて送ってください
-***これが空ならデフォルトのものになります
+
+* required  
+(none)
+* option  
+    * user[display_name]  
+      ユーザーの表示名前  
+      「国」まで書いて送ってください  
+      これが空ならデフォルトのものになります  
+
 ### URL例
 POST https://lightning-thunder.herokuapp.com/api/v1/users?user[display_name]=小柳の国
 ### 例の返り値
@@ -37,13 +39,17 @@ POST https://lightning-thunder.herokuapp.com/api/v1/users?user[display_name]=小
 ##<a name="10"> ユーザーの情報
 ### 表記
 GET /users/find
-*required
-**(none)
-*option
-**user[id]
-***id番号から探します
-**user[display_name]
-***display_nameから探します
+* required
+
+(none)
+
+* option
+user[id]
+　id番号から探します
+
+　user[display_name]
+
+　display_nameから探します
 ### 例の返り値
 {
 "id": 1,
