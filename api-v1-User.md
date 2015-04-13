@@ -7,7 +7,7 @@
 POST users
 
 * required  
-    * user[display_name]
+    * user[display_name]=文字列
       ユーザーの表示名前  
       「国」まで書いて送ってください  
       文字列が「国」で終わっていない場合、デフォルトで用意されたものになります
