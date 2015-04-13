@@ -9,7 +9,7 @@ POST users
 * required  
 (none)
 * option  
-    * ~~user[display_name]~~　2015.04.13.　display_name  
+    * user[display_name]
       ユーザーの表示名前  
       「国」まで書いて送ってください  
       これが空ならデフォルトのものになります  
