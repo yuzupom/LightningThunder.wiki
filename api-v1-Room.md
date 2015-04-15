@@ -128,7 +128,7 @@ GET https://lightning-thunder.herokuapp.com/api/v1/rooms
 　　"creater":{"id": 1, "display_name": "ななしさんの国", "room_id": null, "win_count": 0, "lose_count": 0,…},  
 　　"users":[]  
 }  
-]
+]    
 ### コメント  
 必要に応じてoptionを追加します。 
 言ってね！   
