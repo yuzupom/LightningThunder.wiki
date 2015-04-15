@@ -12,7 +12,7 @@ current_userとは自分自身のことです（言い換えると、APIのリ�
 #API
 ##<a name="1"> 新規ルームの作成
 ### 表記
-POST rooms
+POST rooms  
 * required  
     * room[number_of_players]=integer  
       部屋の収容人数  
@@ -24,6 +24,7 @@ POST rooms
     * room[name]=文字列  
       ルームの名前  
       省略した場合は"room\##{id}"になります  
+
 ### URL例  
 POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players]=4   
 ### 例の返り値
@@ -66,6 +67,7 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 　　}  
 　]  
 }   
+
 ### エラー  
 ！未製作です！  
 すでに他のroomにエントリーしている場合   
