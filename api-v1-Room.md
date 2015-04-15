@@ -21,7 +21,7 @@ POST rooms
       ルームの名前  
       省略した場合は"room\##{id}"になります  
 ### URL例  
-POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players]=4
+POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players]=4   
 ### 例の返り値
 {
 　"id": 45,  
