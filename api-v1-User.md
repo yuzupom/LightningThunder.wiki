@@ -28,7 +28,7 @@ POST https://lightning-thunder.herokuapp.com/api/v1/users?user[display_name]=小
 "room_id": null,  
 "win_count": 0,  
 "lose_count": 0,  
-~~"remember_token": "8d9833381ae4db02e1d86a09e459d81429fb2607",~~ 15.04.15廃止  
+~~"remember_token": "8d9833381ae4db02e1d86a09e459d81429fb2607",~~ 2015.04.15廃止  
 "created_at": "2015-04-12T08:43:50.658Z",  
 "updated_at": "2015-04-12T08:43:50.667Z"  
 }
