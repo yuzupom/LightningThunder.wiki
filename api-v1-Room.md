@@ -4,6 +4,10 @@ current_userとはそのリクエストを飛ばしたひとのことです
 
 #メニュー
 * [新規ルームの作成](#1)
+* [ルーム一覧の取得](#2)
+製作中
+* [ルームへの入室](#3)
+* [入室しているルームの情報の取得](#4)
 
 #API
 ##<a name="1"> 新規ルームの作成
@@ -62,6 +66,9 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 　　}  
 　]  
 }   
+### エラー  
+！未製作です！  
+すでに他のroomにエントリーしている場合   
 ### コメント  
 entried_usersは、この部屋に入室しているuserの一覧です  
 配列であることに注意してください　（この段階では要素は１つしかありません）
@@ -84,8 +91,7 @@ room_status_nameは、部屋の状態です
     *なにかしらのエラーが起きてしまった状態です。  
 
 ***
-#API
-##<a name="1"> 新規ルームの作成
+##<a name="2"> ルーム一覧の取得
 ### 表記
 GET rooms
 * required  
@@ -123,3 +129,6 @@ GET https://lightning-thunder.herokuapp.com/api/v1/rooms
 　　"users":[]  
 }  
 ]
+### コメント  
+必要に応じてoptionを追加します。 
+言ってね！   
