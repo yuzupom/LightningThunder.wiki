@@ -1,17 +1,18 @@
-#注意  
+###緒言  
 いずれのAPIもログインが必須です  
+current_userとはそのリクエストを飛ばしたひとのことです  
+
 #メニュー
 * [新規ルームの作成](#1)
 
-#POST
+#API
 ##<a name="1"> 新規ルームの作成
 ### 表記
 POST rooms
-
 * required  
     * room[number_of_players]=integer  
       部屋の収容人数  
-      今回は４人戦のみなので、４を指定してください  
+      今回は４人戦のみなので、必ず４を指定してください  
 * option  
     * room[creater_id]=integer  
       製作者のid  
@@ -22,112 +23,104 @@ POST rooms
 ### URL例  
 POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players]=4
 ### 例の返り値
-{  
-"id": 2,  
-"creater_id": 1,  
-"room_status_id": null,  
-"name": "room#2",  
-"number_of_players": 4,  
-"created_at": "2015-04-13T06:09:36.570Z",  
-"updated_at": "2015-04-13T06:09:36.573Z"  
+{
+　"id": 45,  
+　"creater_id": 1,  
+　"room_status_id": 10,  
+　"name": "room#45",  
+　"number_of_players": 4,  
+　"created_at": "2015-04-15T01:07:05.297Z",  
+　"updated_at": "2015-04-15T01:07:05.327Z",  
+　"room_status_name": "WaitingForPlayers",  
+　"room_status_names":[  
+　　"CreatingRoom",  
+　　"WaitingForPlayers",  
+　　"BeginingGame",  
+　　"PlayingGame",  
+　　"EndingGame",  
+　　"Closed",  
+　　"Error-Somthing happenes"  
+　],  
+　"creater":{  
+　　"id": 1,  
+　　"display_name": "ななしさんの国",  
+　　"room_id": 45,  
+　　"win_count": 0,  
+　　"lose_count": 0,  
+　　"remember_token": "66bb643affd78d05b7f693cacee08568253d1e71",  
+　　"created_at": "2015-04-13T06:17:19.780Z",  
+　　"updated_at": "2015-04-13T06:17:19.786Z"  
+　},  
+　"entried_users":[
+　　{
+　　　"room_id": 46,
+　　　"id": 1,
+　　　"display_name": "ななしさんの国",
+　　　"win_count": 0,
+　　　"lose_count": 0,
+　　　"remember_token": "66bb643affd78d05b7f693cacee08568253d1e71",
+　　　"created_at": "2015-04-13T06:17:19.780Z",
+　　　"updated_at": "2015-04-15T01:12:51.117Z"
+　　}
+　]
 }  
 ### コメント
-この初めてAPIを呼ぶとremember_tokenがcookieに保存されます
-２回目以降は単にdisplay_nameが更新されるだけです
-このAPIを呼ぶことでセッションが確立し、cookieが破棄されるまで、ログインが継続します
+entried_usersは、この部屋に入室しているuserの一覧です  
+room_status_nameは、部屋の状態です
+*"CreatingRoom"
+    *部屋が製作中であることを表します。
+     現在は参照されることはありません。
+*"WaitingForPlayers"  
+    *部屋が完成し、他プレイヤーを募集している状態です。  
+*"BeginingGame"  
+    *プレイヤーの募集を締め切った状態です。  
+*"PlayingGame"  
+    *ゲーム中です。
+*"EndingGame"  
+    *ゲームを終え、プレイヤーが（成績を見る等のために）残っている状態です。    
+     将来、閲覧モードを作ったなら、この状態以降は閲覧することができません。  
+*"Closed"  
+    *部屋がなくなった状態です。  
+*"Error-Somthing happenes"  
+    *なにかしらのエラーが起きてしまった状態です。  
 
 ***
-
-#作成中
-#GET
-##<a name="10"> ユーザーの情報
+#API
+##<a name="1"> 新規ルームの作成
 ### 表記
-GET /users/find
-* required
-
-(none)
-
-* option
-user[id]
-　id番号から探します
-
-　user[display_name]
-
-　display_nameから探します
-### 例の返り値
-{
-"id": 1,
-"display_name": "小柳の国",
-"room_id": null,
-"win_count": 0,
-"lose_count": 0,
-"remember_token": "8d9833381ae4db02e1d86a09e459d81429fb2607",
-"created_at": "2015-04-12T08:43:50.658Z",
-"updated_at": "2015-04-12T08:43:50.667Z"
-}
-### コメント
-+追加情報#MENU
-* [新規ユーザーの作成/ユーザーの名前の変更](#1)
-
-#POST
-##<a name="1"> 新規ユーザーの作成/ユーザーの名前の変更  
-### 表記
-POST users
-
+GET rooms
 * required  
-(none)
+    * (none)
 * option  
-    * user[display_name]  
-      ユーザーの表示名前  
-      「国」まで書いて送ってください  
-      これが空ならデフォルトのものになります  
-
-### URL例
-POST https://lightning-thunder.herokuapp.com/api/v1/users?user[display_name]=小柳の国
-### 例の返り値
+    * (none)
+### URL例  
+GET https://lightning-thunder.herokuapp.com/api/v1/rooms
+### 例の返り値  
+[  
+　{  
+　　"id": 43,  
+　　"creater_id": 1,  
+　　"room_status_id": 10,  
+　　"name": "room#43",  
+　　"number_of_players": 4,  
+　　"created_at": "2015-04-13T07:00:02.883Z",  
+　　"updated_at": "2015-04-13T07:00:02.895Z",  
+　　"room_status_name": "WaitingForPlayers",  
+　　"room_status_names":["CreatingRoom", "WaitingForPlayers", "BeginingGame", "PlayingGame", "EndingGame",   "Closed", "Error-Somthing happenes"…],  
+　　"creater":{"id": 1, "display_name": "ななしさんの国", "room_id": null, "win_count": 0, "lose_count": 0,…},  
+　　"users":[]  
+　　},  
 {  
-"id": 1,  
-"display_name": "小柳の国",  
-"room_id": null,  
-"win_count": 0,  
-"lose_count": 0,  
-"remember_token": "8d9833381ae4db02e1d86a09e459d81429fb2607",  
-"created_at": "2015-04-12T08:43:50.658Z",  
-"updated_at": "2015-04-12T08:43:50.667Z"  
-}
-### コメント
-この初めてAPIを呼ぶとremember_tokenがcookieに保存されます
-２回目以降は単にdisplay_nameが更新されるだけです
-このAPIを呼ぶことでセッションが確立し、cookieが破棄されるまで、ログインが継続します
-
-***
-
-#作成中
-#GET
-##<a name="10"> ユーザーの情報
-### 表記
-GET /users/find
-* required
-
-(none)
-
-* option
-user[id]
-　id番号から探します
-
-　user[display_name]
-
-　display_nameから探します
-### 例の返り値
-{
-"id": 1,
-"display_name": "小柳の国",
-"room_id": null,
-"win_count": 0,
-"lose_count": 0,
-"remember_token": "8d9833381ae4db02e1d86a09e459d81429fb2607",
-"created_at": "2015-04-12T08:43:50.658Z",
-"updated_at": "2015-04-12T08:43:50.667Z"
-}
-### コメント
-+追加情報
+　　"id": 44,  
+　　"creater_id": 1,  
+　　"room_status_id": 10,  
+　　"name": "room#44",  
+　　"number_of_players": 4,  
+　　"created_at": "2015-04-13T07:00:41.257Z",  
+　　"updated_at": "2015-04-13T07:00:41.263Z",  
+　　"room_status_name": "WaitingForPlayers",  
+　　"room_status_names":["CreatingRoom", "WaitingForPlayers", "BeginingGame", "PlayingGame", "EndingGame",       "Closed", "Error-Somthing happenes"…],  
+　　"creater":{"id": 1, "display_name": "ななしさんの国", "room_id": null, "win_count": 0, "lose_count": 0,…},  
+　　"users":[]  
+}  
+]
