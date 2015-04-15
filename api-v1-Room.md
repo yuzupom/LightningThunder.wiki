@@ -47,7 +47,6 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 　　"room_id": 45,  
 　　"win_count": 0,  
 　　"lose_count": 0,  
-　　"remember_token": "66bb643affd78d05b7f693cacee08568253d1e71",  
 　　"created_at": "2015-04-13T06:17:19.780Z",  
 　　"updated_at": "2015-04-13T06:17:19.786Z"  
 　},  
@@ -58,14 +57,14 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 　　　"display_name": "ななしさんの国",  
 　　　"win_count": 0,  
 　　　"lose_count": 0,  
-　　　"remember_token": "66bb643affd78d05b7f693cacee08568253d1e71",  
 　　　"created_at": "2015-04-13T06:17:19.780Z",  
 　　　"updated_at": "2015-04-15T01:12:51.117Z"  
 　　}  
 　]  
-}  
-### コメント
+}   
+### コメント  
 entried_usersは、この部屋に入室しているuserの一覧です  
+配列であることに注意してください　（この段階では要素は１つしかありません）
 room_status_nameは、部屋の状態です
 *"CreatingRoom"
     *部屋が製作中であることを表します。
