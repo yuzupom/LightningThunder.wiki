@@ -73,24 +73,26 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 すでに他のroomにエントリーしている場合   
 ### コメント  
 entried_usersは、この部屋に入室しているuserの一覧です  
-配列であることに注意してください　（この段階では要素は１つしかありません）
-room_status_nameは、部屋の状態です
-*"CreatingRoom"
-    *部屋が製作中であることを表します。
+配列であることに注意してください　（この段階では要素は１つしかありません） 
+
+room_status_nameは、部屋の状態です  
+
+* "CreatingRoom"
+    * 部屋が製作中であることを表します。
      現在は参照されることはありません。
-*"WaitingForPlayers"  
-    *部屋が完成し、他プレイヤーを募集している状態です。  
-*"BeginingGame"  
-    *プレイヤーの募集を締め切った状態です。  
-*"PlayingGame"  
-    *ゲーム中です。
-*"EndingGame"  
-    *ゲームを終え、プレイヤーが（成績を見る等のために）残っている状態です。    
+* "WaitingForPlayers"  
+    * 部屋が完成し、他プレイヤーを募集している状態です。  
+* "BeginingGame"  
+    * プレイヤーの募集を締め切った状態です。  
+* "PlayingGame"  
+    * ゲーム中です。
+* "EndingGame"  
+    * ゲームを終え、プレイヤーが（成績を見る等のために）残っている状態です。    
      将来、閲覧モードを作ったなら、この状態以降は閲覧することができません。  
-*"Closed"  
-    *部屋がなくなった状態です。  
-*"Error-Somthing happenes"  
-    *なにかしらのエラーが起きてしまった状態です。  
+* "Closed"  
+    * 部屋がなくなった状態です。  
+* "Error-Somthing happenes"  
+    * なにかしらのエラーが起きてしまった状態です。  
 
 ***
 ##<a name="2"> ルーム一覧の取得
@@ -100,8 +102,10 @@ GET rooms
     * (none)
 * option  
     * (none)
+  
 ### URL例  
-GET https://lightning-thunder.herokuapp.com/api/v1/rooms
+GET https://lightning-thunder.herokuapp.com/api/v1/rooms  
+
 ### 例の返り値  
 [  
 　{  
@@ -131,6 +135,7 @@ GET https://lightning-thunder.herokuapp.com/api/v1/rooms
 　　"users":[]  
 }  
 ]    
+
 ### コメント  
 必要に応じてoptionを追加します。 
 言ってね！   
