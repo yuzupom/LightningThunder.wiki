@@ -117,11 +117,26 @@ GET https://lightning-thunder.herokuapp.com/api/v1/rooms
 　　"created_at": "2015-04-13T07:00:02.883Z",  
 　　"updated_at": "2015-04-13T07:00:02.895Z",  
 　　"room_status_name": "WaitingForPlayers",  
-　　"room_status_names":["CreatingRoom", "WaitingForPlayers", "BeginingGame", "PlayingGame", "EndingGame",   "Closed", "Error-Somthing happenes"…],  
-　　"creater":{"id": 1, "display_name": "ななしさんの国", "room_id": null, "win_count": 0, "lose_count": 0,…},  
-　　"users":[]  
+　　"room_status_names":[
+　　　"CreatingRoom", 
+　　　"WaitingForPlayers", 
+　　　"BeginingGame", 
+　　　"PlayingGame", 
+　　　"EndingGame",   
+     "Closed", 
+　　　"Error-Somthing happenes"
+　　],  
+　　"creater":{
+　　　"id": 1, 
+　　　"display_name": "ななしさんの国", 
+　　　"room_id": null, 
+　　　"win_count": 0, 
+　　　"lose_count": 0,
+　　　…
 　　},  
-{  
+　　"users":[]  
+　},  
+　{  
 　　"id": 44,  
 　　"creater_id": 1,  
 　　"room_status_id": 10,  
@@ -130,10 +145,25 @@ GET https://lightning-thunder.herokuapp.com/api/v1/rooms
 　　"created_at": "2015-04-13T07:00:41.257Z",  
 　　"updated_at": "2015-04-13T07:00:41.263Z",  
 　　"room_status_name": "WaitingForPlayers",  
-　　"room_status_names":["CreatingRoom", "WaitingForPlayers", "BeginingGame", "PlayingGame", "EndingGame",       "Closed", "Error-Somthing happenes"…],  
-　　"creater":{"id": 1, "display_name": "ななしさんの国", "room_id": null, "win_count": 0, "lose_count": 0,…},  
+　　"room_status_names":[
+　　　"CreatingRoom", 
+　　　"WaitingForPlayers", 
+　　　"BeginingGame", 
+　　　"PlayingGame", 
+　　　"EndingGame",   
+     "Closed", 
+　　　"Error-Somthing happenes"
+　　],  
+　　"creater":{
+　　　"id": 1, 
+　　　"display_name": "ななしさんの国", 
+　　　"room_id": null, 
+　　　"win_count": 0, 
+　　　"lose_count": 0,
+　　　…
+　　},  
 　　"users":[]  
-}  
+　}  
 ]    
 
 ### コメント  
