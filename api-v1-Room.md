@@ -51,18 +51,18 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 　　"created_at": "2015-04-13T06:17:19.780Z",  
 　　"updated_at": "2015-04-13T06:17:19.786Z"  
 　},  
-　"entried_users":[
-　　{
-　　　"room_id": 46,
-　　　"id": 1,
-　　　"display_name": "ななしさんの国",
-　　　"win_count": 0,
-　　　"lose_count": 0,
-　　　"remember_token": "66bb643affd78d05b7f693cacee08568253d1e71",
-　　　"created_at": "2015-04-13T06:17:19.780Z",
-　　　"updated_at": "2015-04-15T01:12:51.117Z"
-　　}
-　]
+　"entried_users":[  
+　　{  
+　　　"room_id": 46,  
+　　　"id": 1,  
+　　　"display_name": "ななしさんの国",  
+　　　"win_count": 0,  
+　　　"lose_count": 0,  
+　　　"remember_token": "66bb643affd78d05b7f693cacee08568253d1e71",  
+　　　"created_at": "2015-04-13T06:17:19.780Z",  
+　　　"updated_at": "2015-04-15T01:12:51.117Z"  
+　　}  
+　]  
 }  
 ### コメント
 entried_usersは、この部屋に入室しているuserの一覧です  
