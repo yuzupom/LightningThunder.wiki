@@ -5,9 +5,9 @@ current_userとは自分自身のことです（言い換えると、APIのリ�
 #メニュー
 * [新規ルームの作成](#1)
 * [ルーム一覧の取得](#2)    
-製作中
 * [ルームへの入室](#3)
-* [入室しているルームの情報の取得](#4)
+* [ルームからの退室](#4)
+* [入室しているルームの情報の取得](#5)
 
 #API
 ##<a name="1"> 新規ルームの作成
@@ -37,15 +37,15 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 　"created_at": "2015-04-15T01:07:05.297Z",  
 　"updated_at": "2015-04-15T01:07:05.327Z",  
 　"room_status_name": "WaitingForPlayers",  
-　"room_status_names":[  
-　　"CreatingRoom",  
-　　"WaitingForPlayers",  
-　　"BeginingGame",  
-　　"PlayingGame",  
-　　"EndingGame",  
-　　"Closed",  
-　　"Error-Somthing happenes"  
-　],  
+　~~"room_status_names":[~~  
+　　~~"CreatingRoom",~~  
+　　~~"WaitingForPlayers",~~  
+　　~~"BeginingGame",~~  
+　　~~"PlayingGame", ~~ 
+　　~~"EndingGame",~~  
+　　~~"Closed",~~  
+　　~~"Error-Somthing happenes"~~  
+　~~],~~  
 　"creater":{  
 　　"id": 1,  
 　　"display_name": "ななしさんの国",  
@@ -68,14 +68,11 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 　]  
 }   
 
-### エラー  
-！未製作です！  
-すでに他のroomにエントリーしている場合   
 ### コメント  
 entried_usersは、この部屋に入室しているuserの一覧です  
 配列であることに注意してください　（この段階では要素は１つしかありません） 
 
-room_status_nameは、部屋の状態です  
+部屋の状態  
 
 * "CreatingRoom"
     * 部屋が製作中であることを表します。
@@ -169,3 +166,58 @@ GET https://lightning-thunder.herokuapp.com/api/v1/rooms
 ### コメント  
 必要に応じてoptionを追加します。 
 言ってね！   
+
+***
+##<a name="3"> ルームへの入室  
+### 表記
+POST rooms/seats/take
+* required  
+    * room[id]
+* option  
+    * (none)
+  
+### URL例  
+POST https://lightning-thunder.herokuapp.com/api/v1/rooms/seats/take?room[id]=1
+
+### 返り値  
+roomの情報（[新規ルームの作成](#1)の返り値と同じ）
+
+### コメント  
+他のルームにすでに入室しているときは不可   
+waitingForPlayersでないときは不可   
+    
+***
+##<a name="4"> ルームからの退室  
+### 表記  
+POST rooms/seats/leave
+* required  
+    * (none)  
+* option  
+    * (none)  
+  
+### URL例  
+POST https://lightning-thunder.herokuapp.com/api/v1/rooms/seats/leave
+
+### 返り値  
+roomの情報（[新規ルームの作成](#1)の返り値と同じ）  
+  
+### コメント  
+createrが退室した場合は、入室していたユーザー全員も退室して、Closedになります   
+
+***
+##<a name="4"> 入室しているルームの情報の取得  
+### 表記  
+GET room
+* required  
+    * (none)  
+* option  
+    * (none)  
+  
+### URL例  
+POST https://lightning-thunder.herokuapp.com/api/v1/room
+
+### 返り値  
+roomの情報（[新規ルームの作成](#1)の返り値と同じ）  
+  
+### コメント  
+特になし  
