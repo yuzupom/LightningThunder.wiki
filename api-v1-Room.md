@@ -41,7 +41,7 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 　　~~"CreatingRoom",~~  
 　　~~"WaitingForPlayers",~~  
 　　~~"BeginingGame",~~  
-　　~~"PlayingGame", ~~  
+　　~~"PlayingGame", ~~    
 　　~~"EndingGame",~~  
 　　~~"Closed",~~  
 　　~~"Error-Somthing happenes"~~  
@@ -55,7 +55,7 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 　　"created_at": "2015-04-13T06:17:19.780Z",  
 　　"updated_at": "2015-04-13T06:17:19.786Z"  
 　},  
-　"entried_users":[  
+　"seated_users":[  
 　　{  
 　　　"room_id": 46,  
 　　　"id": 1,  
