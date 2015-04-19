@@ -32,12 +32,18 @@ POST https://lightning-thunder.herokuapp.com/api/v1/users?user[display_name]=小
 　~~"remember_token": "8d9833381ae4db02e1d86a09e459d81429fb2607",~~ 2015.04.15  
 　"created_at": "2015-04-12T08:43:50.658Z",   
 　"updated_at": "2015-04-12T08:43:50.667Z"  
+　"ai_id": null,  (2015.04.19追加)  
 }  
   
 ### コメント
 この初めてAPIを呼ぶとremember_tokenがcookieに保存されます  
+  
 ２回目以降は単にdisplay_nameが更新されるだけです  
 このAPIを呼ぶことでセッションが確立し、cookieが破棄されるまで、ログインが継続します  
+  
+ai_idは、基本的にはnullです  
+nullでない場合は、NPCであることを表します  
+  
 他についでに取得したいパラメータがある場合は言ってください    
   
 ***
