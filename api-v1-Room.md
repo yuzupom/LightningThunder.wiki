@@ -41,7 +41,7 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 　　~~"CreatingRoom",~~  
 　　~~"WaitingForPlayers",~~  
 　　~~"BeginingGame",~~  
-　　~~"PlayingGame", ~~ 
+　　~~"PlayingGame", ~~  
 　　~~"EndingGame",~~  
 　　~~"Closed",~~  
 　　~~"Error-Somthing happenes"~~  
@@ -88,7 +88,7 @@ entried_usersは、この部屋に入室しているuserの一覧です
      将来、閲覧モードを作ったなら、この状態以降は閲覧することができません。  
 * "Closed"  
     * 部屋がなくなった状態です。  
-* "Error-Somthing happenes"  
+* ~~"Error-Somthing happenes"~~  "Error"
     * なにかしらのエラーが起きてしまった状態です。  
 
 ***
@@ -105,62 +105,9 @@ GET https://lightning-thunder.herokuapp.com/api/v1/rooms
 
 ### 例の返り値  
 [  
-　{  
-　　"id": 43,  
-　　"creater_id": 1,  
-　　"room_status_id": 10,  
-　　"name": "room#43",  
-　　"number_of_players": 4,  
-　　"created_at": "2015-04-13T07:00:02.883Z",  
-　　"updated_at": "2015-04-13T07:00:02.895Z",  
-　　"room_status_name": "WaitingForPlayers",    
-　　"room_status_names":[  
-　　　"CreatingRoom",   
-　　　"WaitingForPlayers",   
-　　　"BeginingGame",   
-　　　"PlayingGame",   
-　　　"EndingGame",     
-     "Closed",   
-　　　"Error-Somthing happenes"  
-　　],    
-　　"creater":{  
-　　　"id": 1,   
-　　　"display_name": "ななしさんの国",   
-　　　"room_id": null,   
-　　　"win_count": 0,   
-　　　"lose_count": 0,  
-　　　…  
-　　},  
-　　"users":[]  
-　},  
-　{  
-　　"id": 44,  
-　　"creater_id": 1,  
-　　"room_status_id": 10,  
-　　"name": "room#44",  
-　　"number_of_players": 4,  
-　　"created_at": "2015-04-13T07:00:41.257Z",  
-　　"updated_at": "2015-04-13T07:00:41.263Z",  
-　　"room_status_name": "WaitingForPlayers",  
-　　"room_status_names":[  
-　　　"CreatingRoom",   
-　　　"WaitingForPlayers",   
-　　　"BeginingGame",   
-　　　"PlayingGame",   
-　　　"EndingGame",     
-     "Closed",   
-　　　"Error-Somthing happenes"  
-　　],    
-　　"creater":{  
-　　　"id": 1,   
-　　　"display_name": "ななしさんの国",   
-　　　"room_id": null,   
-　　　"win_count": 0,   
-　　　"lose_count": 0,  
-　　　…  
-　　},  
-　　"users":[]  
-　}  
+　roomの情報（[新規ルームの作成](#1)の返り値と同じ）  ,  
+　roomの情報（[新規ルームの作成](#1)の返り値と同じ）  ,  
+  roomの情報（[新規ルームの作成](#1)の返り値と同じ）  
 ]    
 
 ### コメント  
