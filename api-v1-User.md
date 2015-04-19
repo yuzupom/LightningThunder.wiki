@@ -25,7 +25,7 @@ POST https://lightning-thunder.herokuapp.com/api/v1/users?user[display_name]=小
 {   
 　"id": 1,  
 　"display_name": "小柳の国",  
-　"room_id": null,  
+　~~"room_id": null,~~  2015.04.19変更　"seated_room_id": null,
 　"win_count": 0,  
 　"lose_count": 0,  
 　~~"remember_token": "8d9833381ae4db02e1d86a09e459d81429fb2607",~~ 2015.04.15廃止  
