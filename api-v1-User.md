@@ -34,10 +34,10 @@ POST https://lightning-thunder.herokuapp.com/api/v1/users?user[display_name]=小
 }  
   
 ### コメント
-この初めてAPIを呼ぶとremember_tokenがcookieに保存されます
-２回目以降は単にdisplay_nameが更新されるだけです
-このAPIを呼ぶことでセッションが確立し、cookieが破棄されるまで、ログインが継続します
-他についでに取得したいパラメータがある場合は言ってください  
+この初めてAPIを呼ぶとremember_tokenがcookieに保存されます  
+２回目以降は単にdisplay_nameが更新されるだけです  
+このAPIを呼ぶことでセッションが確立し、cookieが破棄されるまで、ログインが継続します  
+他についでに取得したいパラメータがある場合は言ってください    
   
 ***
 ##<a name="2"> (ログイン済みの)自分自身の情報の取得
