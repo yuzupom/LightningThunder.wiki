@@ -43,7 +43,7 @@ POST https://lightning-thunder.herokuapp.com/api/v1/rooms?room[number_of_players
 　　~~"CreatingRoom",~~  
 　　~~"WaitingForPlayers",~~  
 　　~~"BeginingGame",~~  
-　　~~"PlayingGame", ~~    
+　　~~"PlayingGame",~~  
 　　~~"EndingGame",~~  
 　　~~"Closed",~~  
 　　~~"Error-Somthing happenes"~~  
