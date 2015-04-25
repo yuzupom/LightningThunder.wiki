@@ -26,13 +26,20 @@
 ### Game
 |                               | Method |     URL        |    Abstract        |Implemented?|
 |:-----------------------------:|:------:|:--------------:|:------------------:|:----------|
-| Game   |  POST   | /game/start   | NPCを入れて開始 |?|
-| Game   |  POST   | /game/finger   | 指の数を指定 |?|
-| Game   |  POST   | /game/name   | 推理時にドラゴンの名前を指定する |?|
-| Game   |  POST   | /game/ok   | ラウンド終了を了解する |?|
+| Game start   |  POST   | /game/start   | NPCを入れて開始 |?|
+| Game finger   |  POST   | /game/finger   | 指の数を指定 |?|
+| Game name   |  POST   | /game/name   | 推理時にドラゴンの名前を指定する |?|
+| Game ok   |  POST   | /game/ok   | ラウンド終了を了解する |?|
+
+### Dragons
+|                               | Method |     URL        |    Abstract        |Implemented?|
+|:-----------------------------:|:------:|:--------------:|:------------------:|:----------|
+| Dragons index  |  GET   | /dragons   | ドラゴン一覧の取得 |?|
+
 
 **Notes**
 * game関連のAPI作成完了してたらImplementedに丸入れてリンクしといてください(2015-04-26 07:00 @gozagoza)
 
 **変更履歴**
+* Dragonsを追記(2015-04-26 07:40 @gozagoza)
 * API一覧が欲しかったので作成(2015-04-26 07:00 @gozagoza)
