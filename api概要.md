@@ -30,3 +30,9 @@
 | Game   |  POST   | /game/finger   | 指の数を指定 |?|
 | Game   |  POST   | /game/name   | 推理時にドラゴンの名前を指定する |?|
 | Game   |  POST   | /game/ok   | ラウンド終了を了解する |?|
+
+**Notes**
+* game関連のAPI作成完了してたらImplementedに丸入れてリンクしといてください(2015-04-26 07:00 @gozagoza)
+
+**変更履歴**
+* API一覧が欲しかったので作成(2015-04-26 07:00 @gozagoza)
